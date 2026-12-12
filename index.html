@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Секундомер</title>
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+	<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+	<div class="container">
+		<div class="stopwatch-box">
+			<div class="stopwatch-title">Секундомер</div>
+
+			<div class="timer">
+				<div class="time-unit">
+					<div class="time-value day">00</div>
+					<div class="time-label">Дни</div>
+				</div>
+				<div class="sep">:</div>
+				<div class="time-unit">
+					<div class="time-value hours">00</div>
+					<div class="time-label">Часы</div>
+				</div>
+				<div class="sep">:</div>
+				<div class="time-unit">
+					<div class="time-value minutes">00</div>
+					<div class="time-label">Минуты</div>
+				</div>
+				<div class="sep">:</div>
+				<div class="time-unit">
+					<div class="time-value seconds">00</div>
+					<div class="time-label">Секунды</div>
+				</div>
+			</div>
+
+			<div class="btn-wrap">
+				<button class="start-btn">Старт</button>
+				<button class="pause-btn">Стоп</button>
+				<button class="reset-btn">Сбросить</button>
+			</div>
+		</div>
+	</div>
+
+	<script src="script.js"></script>
+</body>
+</html>
+

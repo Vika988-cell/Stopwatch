@@ -1,0 +1,192 @@
+* {
+	box-sizing: border-box;
+	margin: 0;
+	padding: 0;
+}
+
+body {
+	font-family: 'Montserrat', sans-serif;
+	background: #12141d;
+	color: #ffffff;
+	min-height: 100vh;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+}
+
+.container {
+	width: 100%;
+	max-width: 1180px;
+	margin: 0 auto;
+	padding: 0 20px;
+	display: flex;
+	justify-content: center;
+}
+
+/* Корпус секундомера */
+.stopwatch-box {
+	width: 100%;
+	max-width: 620px;
+	background: #1e2230;
+	padding: 40px 50px;
+	border-radius: 24px;
+	box-shadow: 0 20px 50px rgba(0, 0, 0, 0.5);
+	border: 2px solid #2e3448;
+	text-align: center;
+}
+
+.stopwatch-title {
+	font-size: 16px;
+	font-weight: 600;
+	letter-spacing: 3px;
+	text-transform: uppercase;
+	color: #8b94b2;
+	margin-bottom: 25px;
+}
+
+/* Цифровое табло */
+.timer {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	gap: 10px;
+	font-weight: 700;
+}
+
+.time-unit {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	flex: 1;
+}
+
+.time-value {
+	width: 100%;
+	background: #12141d;
+	color: #00f5a0;
+	font-size: 48px;
+	padding: 15px 10px;
+	border-radius: 12px;
+	border: 1px solid #2e3448;
+	box-shadow: inset 0 4px 10px rgba(0, 0, 0, 0.6);
+	font-variant-numeric: tabular-nums;
+}
+
+.time-label {
+	font-size: 12px;
+	font-weight: 400;
+	color: #8b94b2;
+	margin-top: 8px;
+	text-transform: uppercase;
+}
+
+.sep {
+	font-size: 40px;
+	color: #00f5a0;
+	padding-bottom: 22px;
+}
+
+/* Кнопки управления */
+.btn-wrap {
+	display: flex;
+	justify-content: center;
+	gap: 12px;
+	margin-top: 35px;
+}
+
+button {
+	font-family: 'Montserrat', sans-serif;
+	font-size: 17px;
+	font-weight: 600;
+	padding: 14px 24px;
+	border: none;
+	border-radius: 10px;
+	cursor: pointer;
+	transition: transform 0.15s, opacity 0.2s;
+}
+
+button:hover {
+	opacity: 0.9;
+}
+
+button:active {
+	transform: scale(0.96);
+}
+
+.start-btn {
+	background: #00f5a0;
+	color: #12141d;
+}
+
+.pause-btn {
+	background: #ffb703;
+	color: #12141d;
+}
+
+.reset-btn {
+	background: #ff4d6d;
+	color: #ffffff;
+}
+
+/* Адаптив для планшетов и больших телефонов */
+@media (max-width: 600px) {
+	.stopwatch-box {
+		padding: 30px 20px;
+		border-radius: 18px;
+	}
+
+	.timer {
+		gap: 6px;
+	}
+
+	.time-value {
+		font-size: 32px;
+		padding: 12px 6px;
+	}
+
+	.sep {
+		font-size: 28px;
+		padding-bottom: 20px;
+	}
+
+	.time-label {
+		font-size: 10px;
+	}
+
+	.btn-wrap {
+		margin-top: 25px;
+		gap: 8px;
+	}
+
+	button {
+		flex: 1;
+		font-size: 15px;
+		padding: 12px 10px;
+	}
+}
+
+/* Адаптив для узких экранов (320px - 400px) */
+@media (max-width: 400px) {
+	.stopwatch-box {
+		padding: 25px 12px;
+	}
+
+	.timer {
+		gap: 4px;
+	}
+
+	.time-value {
+		font-size: 24px;
+		padding: 10px 4px;
+		border-radius: 8px;
+	}
+
+	.sep {
+		font-size: 22px;
+		padding-bottom: 18px;
+	}
+
+	.btn-wrap {
+		flex-direction: column;
+	}
+}
